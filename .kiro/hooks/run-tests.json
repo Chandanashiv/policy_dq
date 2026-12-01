@@ -1,0 +1,13 @@
+﻿{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Run Tests After Task",
+      "trigger": "PostTaskExec",
+      "action": {
+        "type": "command",
+        "command": "cd c:\\Users\\LENOVO\\policy_dq && uv run pytest --tb=short -q 2>&1; if ($LASTEXITCODE -ne 0) { Write-Error \"Tests failed — fix failures before continuing.\"; exit 1 }"
+      }
+    }
+  ]
+}

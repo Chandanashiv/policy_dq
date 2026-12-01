@@ -1,0 +1,14 @@
+﻿{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Ruff Lint and Format Check",
+      "trigger": "PostFileSave",
+      "matcher": "\\.(py)$",
+      "action": {
+        "type": "command",
+        "command": "cd c:\\Users\\LENOVO\\policy_dq && uv run ruff check . 2>&1; $lintExit = $LASTEXITCODE; uv run ruff format --check . 2>&1; $fmtExit = $LASTEXITCODE; if ($lintExit -ne 0) { Write-Error \"Ruff lint check failed — run 'uv run ruff check --fix .' to auto-fix.\"; exit 1 }; if ($fmtExit -ne 0) { Write-Error \"Ruff format check failed — run 'uv run ruff format .' to reformat.\"; exit 1 }"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+﻿name: customer-quality
+rules:
+  - name: customer_id_required
+    field: customer_id
+    type: required
+    severity: error
+  - name: email_format
+    field: email
+    type: regex
+    params:
+      pattern: '^[^@]+@[^@]+\.[^@]+$'
+    severity: error
+  - name: age_range
+    field: age
+    type: range
+    params:
+      min: 18
+      max: 99
+    severity: warning
+  - name: customer_id_unique
+    field: customer_id
+    type: unique
+    severity: error

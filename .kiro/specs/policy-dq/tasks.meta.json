@@ -1,0 +1,447 @@
+{
+  "pbtResults": {
+    "7.2 Write property test for required validator — missing or empty triggers Finding": {
+      "status": "passed",
+      "lastRunTimestamp": 1796033736235
+    },
+    "7.3 Write property test for required validator — non-empty produces no Finding": {
+      "status": "passed",
+      "lastRunTimestamp": 1796033739996
+    },
+    "10.2 Write property test for range validator correctness": {
+      "status": "passed",
+      "lastRunTimestamp": 1796033754582
+    }
+  },
+  "executionHistory": {
+    "1. Scaffold project structure and package skeleton": [
+      {
+        "executionId": "2d0b1f2c-c8f0-47a6-b22c-ce70eea69f74",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796030984570
+      },
+      {
+        "executionId": "2d0b1f2c-c8f0-47a6-b22c-ce70eea69f74",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796031076412
+      }
+    ],
+    "2.1 Implement `models.py`": [
+      {
+        "executionId": "3347519c-d34b-46d7-84a0-66552ea839a5",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796031208871
+      },
+      {
+        "executionId": "3347519c-d34b-46d7-84a0-66552ea839a5",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796031305319
+      }
+    ],
+    "2. Implement data models": [
+      {
+        "executionId": "3347519c-d34b-46d7-84a0-66552ea839a5",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796031305560
+      }
+    ],
+    "3.1 Implement `parsers.py` — `parse_csv`": [
+      {
+        "executionId": "7086d322-a08c-42fa-a925-8e18b84c9507",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796031518504
+      },
+      {
+        "executionId": "7086d322-a08c-42fa-a925-8e18b84c9507",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796031665999
+      }
+    ],
+    "3.2 Implement `parsers.py` — `parse_json`": [
+      {
+        "executionId": "d8116729-ded7-4e87-b2a4-63a5f968fe26",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796031803559
+      },
+      {
+        "executionId": "d8116729-ded7-4e87-b2a4-63a5f968fe26",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796031973743
+      }
+    ],
+    "3. Implement CSV and JSON parsers": [
+      {
+        "executionId": "d8116729-ded7-4e87-b2a4-63a5f968fe26",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796031974023
+      }
+    ],
+    "4.1 Implement `rule_loader.py` — `load_policy`": [
+      {
+        "executionId": "e6e1bf33-8b47-4398-9ec3-60456ded16dc",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796032185678
+      },
+      {
+        "executionId": "e6e1bf33-8b47-4398-9ec3-60456ded16dc",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796032407112
+      }
+    ],
+    "4. Implement Rule Loader": [
+      {
+        "executionId": "e6e1bf33-8b47-4398-9ec3-60456ded16dc",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796032407402
+      }
+    ],
+    "5.1 Implement `mcp_client.py`": [
+      {
+        "executionId": "94335f99-9527-4649-a1a1-f511f22f144f",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796032637865
+      },
+      {
+        "executionId": "94335f99-9527-4649-a1a1-f511f22f144f",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796032746858
+      }
+    ],
+    "5. Implement MCP Client": [
+      {
+        "executionId": "94335f99-9527-4649-a1a1-f511f22f144f",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796032746974
+      }
+    ],
+    "6. Checkpoint — verify models, parsers, rule loader, MCP client": [
+      {
+        "executionId": "74ef6751-a641-4134-a469-b73ad963d4c9",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033033647
+      },
+      {
+        "executionId": "74ef6751-a641-4134-a469-b73ad963d4c9",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033037925
+      }
+    ],
+    "7.1 Implement `validators/required.py` — `validate(record, record_index, rule) -> list[Finding]`": [
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033356724
+      },
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033823593
+      }
+    ],
+    "8.1 Implement `validators/type_check.py` — `validate(record, record_index, rule) -> list[Finding]`": [
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033360372
+      },
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033827730
+      }
+    ],
+    "9.1 Implement `validators/regex_check.py` — `validate(record, record_index, rule) -> list[Finding]`": [
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033364816
+      },
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033831933
+      }
+    ],
+    "10.1 Implement `validators/range_check.py` — `validate(record, record_index, rule) -> list[Finding]`": [
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033368481
+      },
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033835647
+      }
+    ],
+    "11.1 Implement `validators/uniqueness.py` — `validate(records, rule) -> list[Finding]`": [
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033372867
+      },
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033839330
+      }
+    ],
+    "12.1 Implement `validators/cross_field.py` — `validate(record, record_index, rule) -> list[Finding]`": [
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033376686
+      },
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033843899
+      }
+    ],
+    "7. Implement Required Field Validator": [
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033823826
+      }
+    ],
+    "8. Implement Type Check Validator": [
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033827841
+      }
+    ],
+    "9. Implement Regex Check Validator": [
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033832044
+      }
+    ],
+    "10. Implement Range Check Validator": [
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033835758
+      }
+    ],
+    "11. Implement Uniqueness Validator": [
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033839446
+      }
+    ],
+    "12. Implement Cross-Field Validator": [
+      {
+        "executionId": "89b783b4-3f97-453b-afe2-bc40cddd797c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796033844047
+      }
+    ],
+    "13. Wire validator dispatch table": [
+      {
+        "executionId": "5412d24f-bae4-477f-9a57-9b06edc20987",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796034093613
+      },
+      {
+        "executionId": "5412d24f-bae4-477f-9a57-9b06edc20987",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796034206336
+      }
+    ],
+    "14. Checkpoint — verify all six validators and dispatch table": [
+      {
+        "executionId": "1653cb15-b351-4db0-a8f0-f1c806729a5c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796034504504
+      },
+      {
+        "executionId": "1653cb15-b351-4db0-a8f0-f1c806729a5c",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796034508465
+      }
+    ],
+    "15.1 Implement `reporters/console.py` — `render(report: ValidationReport) -> str`": [
+      {
+        "executionId": "3d974519-557c-4f04-8525-ab6f0f216c63",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796034715121
+      },
+      {
+        "executionId": "3d974519-557c-4f04-8525-ab6f0f216c63",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796036528917
+      }
+    ],
+    "16.1 Implement `reporters/json_reporter.py` — `write(report: ValidationReport, output_dir: Path) -> Path`": [
+      {
+        "executionId": "3d974519-557c-4f04-8525-ab6f0f216c63",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796034718959
+      },
+      {
+        "executionId": "3d974519-557c-4f04-8525-ab6f0f216c63",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796036533796
+      }
+    ],
+    "17.1 Implement `reporters/markdown_reporter.py` — `write(report: ValidationReport, output_dir: Path) -> Path`": [
+      {
+        "executionId": "3d974519-557c-4f04-8525-ab6f0f216c63",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796034723170
+      },
+      {
+        "executionId": "3d974519-557c-4f04-8525-ab6f0f216c63",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796036537607
+      }
+    ],
+    "15. Implement Console Reporter": [
+      {
+        "executionId": "3d974519-557c-4f04-8525-ab6f0f216c63",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796036529246
+      }
+    ],
+    "16. Implement JSON Reporter": [
+      {
+        "executionId": "3d974519-557c-4f04-8525-ab6f0f216c63",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796036534067
+      }
+    ],
+    "17. Implement Markdown Reporter": [
+      {
+        "executionId": "3d974519-557c-4f04-8525-ab6f0f216c63",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796036537735
+      }
+    ],
+    "18.1 Implement `load_dataset(path: str | Path) -> list[Record]`": [
+      {
+        "executionId": "b1cbd43e-b78c-4e84-a91f-a75dea750bf5",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796037622572
+      },
+      {
+        "executionId": "b1cbd43e-b78c-4e84-a91f-a75dea750bf5",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796037890236
+      }
+    ],
+    "18.2 Implement `load_policy(source: str | Path, transport=None) -> Policy`": [
+      {
+        "executionId": "b1cbd43e-b78c-4e84-a91f-a75dea750bf5",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796037626512
+      },
+      {
+        "executionId": "b1cbd43e-b78c-4e84-a91f-a75dea750bf5",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796037894414
+      }
+    ],
+    "18.3 Implement `validate(dataset_path, rules_source, output_dir=None, severity_threshold=\"error\", transport=None) -> ValidationReport`": [
+      {
+        "executionId": "81676672-d4e7-4f93-873f-2fa97449030d",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796045881788
+      },
+      {
+        "executionId": "638f1c8a-b232-40d5-a5a7-c10c00cfb9a4",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796101858921
+      }
+    ],
+    "18. Implement Python API (`api.py`)": [
+      {
+        "executionId": "638f1c8a-b232-40d5-a5a7-c10c00cfb9a4",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796101859251
+      }
+    ],
+    "19. Expose public API via `__init__.py`": [
+      {
+        "executionId": "41fd8664-dfcc-41a8-b063-2d96d2e8e2f8",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796102607593
+      },
+      {
+        "executionId": "41fd8664-dfcc-41a8-b063-2d96d2e8e2f8",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796102975840
+      }
+    ],
+    "20. Checkpoint — verify reporters and API": [
+      {
+        "executionId": "3d34ba02-71c3-4b9f-93ed-752b4192de87",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796104408057
+      },
+      {
+        "executionId": "3d34ba02-71c3-4b9f-93ed-752b4192de87",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796104415288
+      }
+    ],
+    "21.1 Implement `validate` command": [
+      {
+        "executionId": "10ec5737-c227-4ede-8e43-4330ec08b30b",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796104750503
+      },
+      {
+        "executionId": "10ec5737-c227-4ede-8e43-4330ec08b30b",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796104957354
+      }
+    ],
+    "21.2 Implement `summarize` command": [
+      {
+        "executionId": "10ec5737-c227-4ede-8e43-4330ec08b30b",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796104757787
+      },
+      {
+        "executionId": "10ec5737-c227-4ede-8e43-4330ec08b30b",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796104963609
+      }
+    ],
+    "21. Implement CLI (`cli.py`)": [
+      {
+        "executionId": "10ec5737-c227-4ede-8e43-4330ec08b30b",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796104963904
+      }
+    ],
+    "22. Write CLI integration tests": [
+      {
+        "executionId": "0890928b-7efc-46e5-b009-1ae01676f6f1",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796105312409
+      },
+      {
+        "executionId": "0890928b-7efc-46e5-b009-1ae01676f6f1",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796105521146
+      }
+    ],
+    "23. Write shared test fixtures (`conftest.py`)": [
+      {
+        "executionId": "205bfbed-2faf-40c4-8de7-d4c07b25d28b",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796105802035
+      },
+      {
+        "executionId": "205bfbed-2faf-40c4-8de7-d4c07b25d28b",
+        "chatSessionId": "sess_f3250391-a1c4-4e55-96d6-53be6c0127f2",
+        "timestamp": 1796106202242
+      }
+    ]
+  }
+}

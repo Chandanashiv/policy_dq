@@ -1,0 +1,4 @@
+﻿customer_id,name,email,age
+C101,Anu,invalid-email,15
+C101,Ravi,ravi@example.com,150
+,Meera,meera@example.com,25

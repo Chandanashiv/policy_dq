@@ -1,0 +1,14 @@
+﻿{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Implementation Quality Reminder",
+      "trigger": "PostFileSave",
+      "matcher": "src/policy_dq/.*\\.py$",
+      "action": {
+        "type": "agent",
+        "prompt": "A policy_dq source file was just saved. Before continuing, verify the following quality standards from the project steering files are met in the changed file:\n\n1. **Type hints** — every function and method must have annotations on all parameters and the return type. No bare `Any` unless unavoidable.\n2. **Unit tests** — every public function must have at least one corresponding test in the matching file under `tests/`. If this is a new function, check whether a test exists or needs to be added.\n3. **Error handling** — the file must raise the correct typed exception (`FileNotFoundError`, `ValueError`, `ConnectionError`, `RuntimeError`, or `IOError`) with a descriptive message. No bare `except: pass`.\n4. **Business logic boundary** — if the saved file is `cli.py`, confirm that the command functions contain no business logic (no `if`/`for` beyond argument handling and exception catching).\n5. **Module boundary** — confirm the file does not import from a module it is not permitted to import from (see `structure.md` boundary table).\n\nOnly raise a concern if one of the above is clearly missing or violated. Do not repeat this check for the same code that already satisfies these standards."
+      }
+    }
+  ]
+}
